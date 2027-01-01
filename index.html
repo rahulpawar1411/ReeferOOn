@@ -1,0 +1,973 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReeferON | Integrated Cold Chain, Warehousing &amp; Reefer Logistics</title>
+  <meta name="description" content="Reeferon Supply Chain Solutions provides end-to-end cold warehousing, temperature-controlled reefer transportation, international logistics, and supply chain consulting.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://reeferon.com/">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ReeferON | Integrated Cold Chain &amp; Logistics Solutions">
+  <meta property="og:description" content="Cold warehousing, reefer fleet transportation, and integrated cold supply chain solutions.">
+  <meta property="og:url" content="https://reeferon.com/">
+
+  <!-- Structured Data (Schema.org JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://reeferon.com/#organization",
+        "name": "Reeferon Supply Chain Solutions Private Limited",
+        "url": "https://reeferon.com/",
+        "email": "smile@reeferon.com",
+        "telephone": "+91-7678047222",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1903, 19th Floor, Ambience Court, Sector 19D, Vashi",
+          "addressLocality": "Thane",
+          "addressRegion": "Maharashtra",
+          "postalCode": "400705",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://reeferon.com/#website",
+        "url": "https://reeferon.com/",
+        "name": "ReeferON",
+        "publisher": { "@id": "https://reeferon.com/#organization" }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Tailwind & Design System Tokens -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#111315',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#262A2E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#0284C7',
+        'light-on-secondary': '#131313',
+        'light-secondary-container': '#E0F2FE',
+        'light-on-secondary-container': '#075985',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#111315',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F7F8',
+        'light-surface-container': '#EFF1F3',
+        'light-surface-container-high': '#E5E8EC',
+        'light-surface-container-highest': '#DCE0E5',
+        'light-on-surface': '#111315',
+        'light-surface-variant': '#F0F2F5',
+        'light-on-surface-variant': '#5C6168',
+        'light-outline': '#8C929B',
+        'light-outline-variant': '#E5E7EB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    #hero {
+      min-height: calc(100svh - 65px);
+      display: flex;
+      flex-direction: column;
+    }
+    #hero .hero-copy {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    #hero .hero-media {
+      margin-top: auto;
+      width: 100%;
+    }
+    @media (min-width: 768px) {
+      #hero img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-width: none;
+      }
+    }
+    @media (max-width: 767px) {
+      #hero .hero-media {
+        position: relative;
+        flex: 0 0 auto;
+        width: 100%;
+        height: min(42svh, 268px);
+        overflow: hidden;
+      }
+      #hero img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        max-width: none;
+        object-fit: cover;
+        object-position: 46% 72%;
+      }
+      #achievements .stat-value { font-size: 1.25rem; line-height: 1.5rem; }
+      #achievements .stat-label { font-size: 0.6875rem; line-height: 0.95rem; }
+    }
+    @media (max-height: 520px) {
+      #hero { padding-top: 0.5rem; }
+      #hero h1 { font-size: 1.25rem; }
+      #hero p { font-size: 0.8125rem; line-height: 1.4; }
+      #hero .hero-copy { padding-bottom: 0.5rem; }
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:px-gutter-md focus:py-2 focus:bg-light-primary focus:text-light-on-primary focus:rounded-full">
+    Skip to main content
+  </a>
+
+  <!-- =====================================================================
+       SITE HEADER & RESPONSIVE NAVIGATION
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo -->
+      <a href="/" class="flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm shrink-0">
+        <img src="logo/logo.png" alt="ReeferON — Anything to Everything in Cold Chain" class="h-12 w-auto object-contain">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#achievements" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Achievements</a>
+        <a href="#what-we-do" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">What We Do</a>
+        <a href="#services" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Services</a>
+        <a href="#network" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Network</a>
+        <a href="#leadership" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Leadership</a>
+        <a href="#case-studies" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Case Studies</a>
+        <a href="#gallery" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">Gallery</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="#connect" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Connect With Us</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+      <ul class="flex flex-col gap-gutter-xs">
+        <li><a href="#achievements" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Achievements</a></li>
+        <li><a href="#what-we-do" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">What We Do</a></li>
+        <li><a href="#services" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Our Services</a></li>
+        <li><a href="#network" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Our Network</a></li>
+        <li><a href="#leadership" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Our People &amp; Leadership</a></li>
+        <li><a href="#case-studies" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Case Studies</a></li>
+        <li><a href="#social-media" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Social Media</a></li>
+        <li><a href="#connect" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Connect With Us</a></li>
+        <li><a href="#gallery" class="block py-2 font-body text-body-md text-light-on-surface border-b border-light-outline-variant">Gallery</a></li>
+        <li><a href="#customers" class="block py-2 font-body text-body-md text-light-on-surface">Our Customers</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =====================================================================
+         HERO SECTION (Centered Text on Top + Full-Width Truck Visual Lower Down)
+         ===================================================================== -->
+    <section id="hero" aria-labelledby="heading-hero" data-cms-section="hero" class="relative w-full bg-light-surface pt-5 sm:pt-5 md:pt-6 lg:pt-8">
+      <div class="hero-copy relative z-10 w-full max-w-5xl mx-auto px-5 sm:px-6 md:px-8 flex flex-col items-center text-center pb-4 sm:pb-4 md:pb-5">
+        <div class="w-full max-w-3xl flex flex-col items-center gap-3">
+          <h1 id="heading-hero" class="font-display text-[1.5rem] sm:text-[1.625rem] md:text-[clamp(1.375rem,1.6vw+0.85rem,2.25rem)] leading-[1.25] tracking-tight text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Cold chain logistics, engineered for precision.
+          </h1>
+          <p class="font-body text-[0.9375rem] md:text-[clamp(0.8125rem,2.1vw,1rem)] leading-6 text-light-on-surface-variant text-pretty max-w-[22rem] md:max-w-2xl" data-design-text-token="body-md">
+            End-to-end temperature-controlled warehousing, GPS-tracked reefer fleets, and international cold-chain consulting across India.
+          </p>
+        </div>
+      </div>
+      <div class="hero-media w-full shrink-0">
+        <img src="images/reefer_hero%20img.png" alt="ReeferON temperature-controlled refrigerated truck on highway" width="1493" height="409" class="block w-full h-auto max-w-none">
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 1: ACHIEVEMENTS (Compact Unboxed Stats + Trophy Showcase)
+         ===================================================================== -->
+    <section id="achievements" aria-labelledby="heading-achievements" data-cms-section="achievements" class="py-12 md:py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 id="heading-achievements" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Achievements
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Industry recognition, awards, and measurable cold-chain reliability built over years of operational excellence.
+          </p>
+        </div>
+
+        <!-- Compact Unboxed Numbers -->
+        <div class="max-w-4xl mx-auto w-full grid grid-cols-3 gap-gutter-sm md:gap-0 md:divide-x md:divide-light-outline-variant text-center">
+          <div class="px-1 md:px-gutter-lg flex flex-col items-center gap-gutter-xs">
+            <p class="stat-value font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">99.4%</p>
+            <p class="stat-label font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">On-time schedule compliance</p>
+          </div>
+          <div class="px-1 md:px-gutter-lg flex flex-col items-center gap-gutter-xs">
+            <p class="stat-value font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">50,000+</p>
+            <p class="stat-label font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pallet positions managed</p>
+          </div>
+          <div class="px-1 md:px-gutter-lg flex flex-col items-center gap-gutter-xs">
+            <p class="stat-value font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">30%</p>
+            <p class="stat-label font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Lower cold-chain loss</p>
+          </div>
+        </div>
+
+        <!-- Achievement Trophy Showcase (Unboxed PNG-Ready Image Content) -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg md:gap-gutter-xl">
+          <figure class="flex flex-col items-center text-center gap-gutter-sm">
+            <img src="images/award-corporate-excellence.png" alt="Cold Chain Excellence Award Trophy" class="w-full h-56 object-contain rounded-md block">
+            <figcaption class="flex items-center justify-center gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cold Chain Excellence</span>
+              <span class="font-label text-label-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-full">2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="flex flex-col items-center text-center gap-gutter-sm">
+            <img src="images/award-global-logistics.png" alt="Logistics Innovation &amp; Telemetry Honor Plaque" class="w-full h-56 object-contain rounded-md block">
+            <figcaption class="flex items-center justify-center gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Fleet Telemetry Honor</span>
+              <span class="font-label text-label-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-full">2024</span>
+            </figcaption>
+          </figure>
+
+          <figure class="flex flex-col items-center text-center gap-gutter-sm">
+            <img src="images/award-sustainability.png" alt="Sustainable Cold Warehousing Trophy" class="w-full h-56 object-contain rounded-md block">
+            <figcaption class="flex items-center justify-center gap-gutter-sm">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Zero-Excursion Award</span>
+              <span class="font-label text-label-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-full">2023</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 2: WHAT WE DO (Reference: "Compatible with your business." Split Layout)
+         ===================================================================== -->
+    <section id="what-we-do" aria-labelledby="heading-what-we-do" data-cms-section="what-we-do" class="py-12 md:py-section bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <h2 id="heading-what-we-do" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            What We Do
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+            ReeferON unifies temperature-controlled warehousing, primary and secondary reefer transport, and port clearance into one accountable cold-chain partner.
+          </p>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-xs">
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-sm bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">ac_unit</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Multi-temperature warehousing.</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Dedicated frozen, chilled, and blast-freezing rooms backed by automated WMS inventory tracking.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-sm bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_shipping</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">GPS &amp; IoT reefer fleet.</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Live cabin temperature logs, door-sensor alerts, and dual-compartment trucks for mixed loads.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-sm bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Port &amp; international forwarding.</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Seamless reefer container drayage, customs coordination, and export cold-chain staging at major ports.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <span class="w-9 h-9 rounded-sm bg-light-secondary-container text-light-on-secondary-container inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+              </span>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cold-chain network consulting.</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Facility design, lane modeling, and compliance audits tailored for dairy, seafood, QSR, and pharma.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-low">
+            <img src="images/cold-storage-loading-dock.png" alt="Modern cold-storage loading dock with refrigerated delivery van" class="w-full h-auto object-cover block">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 3: OUR SERVICES (Scalable for individual service detail pages)
+         ===================================================================== -->
+    <section id="services" aria-labelledby="heading-services" data-cms-section="services" class="py-12 md:py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 id="heading-services" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Our Services
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Modular cold-chain solutions structured for dedicated enterprise SLAs and rapid regional scaling.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="flex flex-col justify-between rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm h-full">
+            <div>
+              <img src="images/warehouse-pallet-racking.png" alt="Automated temperature-controlled cold storage warehouse racking" class="w-full h-48 object-cover block">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Cold Warehousing</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Multi-chamber frozen and chilled pallet storage with FEFO batch control and blast freezing.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <a href="/services/cold-warehousing" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface hover:underline">
+                <span data-design-text-token="label-lg">Explore service</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm h-full">
+            <div>
+              <img src="images/reefer-semi-truck-at-hub.png" alt="ReeferON refrigerated semi-truck at logistics hub" class="w-full h-48 object-cover block">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Reefer Transportation</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Primary line-haul and last-mile refrigerated fleet with 24/7 GPS and thermal compliance monitoring.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <a href="/services/reefer-transportation" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface hover:underline">
+                <span data-design-text-token="label-lg">Explore service</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden shadow-sm h-full">
+            <div>
+              <img src="images/port-reefer-containers.png" alt="Refrigerated shipping containers at maritime port terminal" class="w-full h-48 object-cover block">
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">International Logistics</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Import-export reefer container handling, port-to-warehouse drayage, and customs staging.
+                </p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg">
+              <a href="/services/international-logistics" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface hover:underline">
+                <span data-design-text-token="label-lg">Explore service</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 4: OUR NETWORK (Operational Presence & Hubs)
+         ===================================================================== -->
+    <section id="network" aria-labelledby="heading-network" data-cms-section="network" class="py-12 md:py-section bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <h2 id="heading-network" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Our Network
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-md">
+            Strategically positioned cold-chain hubs connecting major consumption metros, agricultural belts, and maritime gateways across India.
+          </p>
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">14+</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Regional Hubs</p>
+            </div>
+            <div class="p-gutter-md rounded-md bg-light-surface-container-low border border-light-outline-variant">
+              <p class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">22+</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">States Covered</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Navi Mumbai &amp; JNPT</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">HQ Hub</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Port-adjacent cold storage, import-export staging, and West India distribution command center.
+            </p>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Delhi NCR</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">North Hub</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              High-throughput QSR, dairy, and retail fulfillment serving Northern India corridors.
+            </p>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bengaluru</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">South Hub</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Pharma-grade temperature-controlled chambers and urban last-mile reefer dispatch.
+            </p>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Chennai &amp; Mundra</h3>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Port Gateways</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Dedicated seafood, agro, and containerised reefer corridors linking coastal terminals.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 5: OUR PEOPLE & LEADERSHIP
+         ===================================================================== -->
+    <section id="leadership" aria-labelledby="heading-leadership" data-cms-section="leadership" class="py-12 md:py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 id="heading-leadership" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Our People &amp; Leadership
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Experienced cold-chain operators, fleet engineers, and supply chain strategists leading ReeferON forward.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm h-full">
+            <div class="flex items-center gap-gutter-md">
+              <img src="images/rajesh-nair.png" alt="Portrait of Rajesh Nair, Managing Director" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Rajesh Nair</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Managing Director</p>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              18+ years building integrated cold-chain infrastructure, port logistics, and enterprise 3PL networks.
+            </p>
+          </article>
+
+          <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm h-full">
+            <div class="flex items-center gap-gutter-md">
+              <img src="images/ananya-deshmukh.png" alt="Portrait of Ananya Deshmukh, Head of Cold Chain Strategy" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Ananya Deshmukh</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Director, Supply Chain Strategy</p>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Leads key account onboarding, QA compliance, and multi-city cold warehousing expansion programs.
+            </p>
+          </article>
+
+          <article class="flex flex-col gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm h-full">
+            <div class="flex items-center gap-gutter-md">
+              <img src="images/vikram-kulkarni.png" alt="Portrait of Vikram Kulkarni, VP Fleet Operations" class="w-16 h-16 rounded-full object-cover border border-light-outline-variant shrink-0">
+              <div class="flex flex-col">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Vikram Kulkarni</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">VP, Fleet &amp; Telemetry Operations</p>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Oversees national reefer dispatch, predictive maintenance, and real-time thermal SLA compliance.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 6: CASE STUDIES (Reference: "Results that speak for themselves." Card)
+         ===================================================================== -->
+    <section id="case-studies" aria-labelledby="heading-case-studies" data-cms-section="case-studies" class="py-12 md:py-section bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 id="heading-case-studies" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Case Studies
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+            How leading food, dairy, and pharmaceutical brands cut spoilage and optimize cold-chain costs with ReeferON.
+          </p>
+        </div>
+
+        <!-- Featured Result Card (Echoes Reference Screenshot) -->
+        <article class="max-w-4xl mx-auto w-full p-gutter-xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-lg">
+          <blockquote class="font-headline text-headline-md text-light-on-surface text-pretty" data-design-text-token="headline-md">
+            “Since transitioning our West-to-North chilled distribution to <span class="text-light-on-secondary-container">ReeferON</span>, our fleet achieved zero temperature excursions and <span class="bg-light-secondary-container text-light-on-secondary-container px-gutter-xs py-0.5 rounded-sm">reduced transit costs by 27%.</span>”
+          </blockquote>
+
+          <div class="flex items-center gap-gutter-sm">
+            <img src="images/rajesh-nair.png" alt="Client Operations Director" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sandeep Mehta</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">VP Supply Chain, FreshHarvest Dairy Foods</span>
+            </div>
+          </div>
+
+          <!-- Clean SVG Cost Reduction Trend Curve -->
+          <div class="w-full pt-gutter-sm border-t border-light-outline-variant">
+            <svg viewBox="0 0 600 130" class="w-full h-auto" role="img" aria-label="6-month cold chain cost reduction curve from 100% down to 73%">
+              <line x1="24" y1="24" x2="576" y2="24" stroke="#E5E7EB" stroke-width="1" stroke-dasharray="4 4"></line>
+              <line x1="24" y1="96" x2="576" y2="96" stroke="#E5E7EB" stroke-width="1"></line>
+              <path d="M 24 24 C 170 24, 240 96, 420 96 L 576 96" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round"></path>
+              <circle cx="110" cy="24" r="5" fill="#0284C7"></circle>
+              <circle cx="110" cy="24" r="10" fill="#0284C7" fill-opacity="0.18"></circle>
+              <text x="546" y="18" fill="#5C6168" font-size="11" font-family="Inter, sans-serif">100%</text>
+              <text x="546" y="88" fill="#0284C7" font-size="12" font-weight="600" font-family="Inter, sans-serif">73%</text>
+              <text x="88" y="120" fill="#8C929B" font-size="11" font-family="Inter, sans-serif">Month 1</text>
+              <text x="240" y="120" fill="#8C929B" font-size="11" font-family="Inter, sans-serif">Month 3</text>
+              <text x="395" y="120" fill="#8C929B" font-size="11" font-family="Inter, sans-serif">Month 5</text>
+              <text x="530" y="120" fill="#8C929B" font-size="11" font-family="Inter, sans-serif">Month 6</text>
+            </svg>
+          </div>
+        </article>
+
+        <!-- Secondary Case Study Cards (Ready for Individual Case Study Pages) -->
+        <div class="max-w-4xl mx-auto w-full grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">Pharma Cold Chain</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">2–8°C Biologics Corridor Across 9 Cities</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Challenge: Frequent tarmac delays. Solution: Dedicated dual-sensor reefers. Result: 99.8% thermal compliance.
+              </p>
+            </div>
+            <a href="/case-studies/pharma-corridor" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface hover:underline">
+              <span data-design-text-token="label-lg">Read case study</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-low border border-light-outline-variant flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-secondary-container" data-design-text-token="label-sm">QSR &amp; Frozen Foods</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Multi-Temperature Hub Consolidation</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                Challenge: Fragmented regional depots. Solution: Central Vashi hub + milk-runs. Result: 22% faster replenishment.
+              </p>
+            </div>
+            <a href="/case-studies/qsr-consolidation" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface hover:underline">
+              <span data-design-text-token="label-lg">Read case study</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 7: SOCIAL MEDIA
+         ===================================================================== -->
+    <section id="social-media" aria-labelledby="heading-social-media" data-cms-section="social-media" class="py-12 md:py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="heading-social-media" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Social Media
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Latest fleet milestones, cold-chain insights, and operational updates.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-lg text-light-on-surface hover:bg-light-surface-container">LinkedIn</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-lg text-light-on-surface hover:bg-light-surface-container">Instagram</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-lg text-light-on-surface hover:bg-light-surface-container">YouTube</a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">LinkedIn • Fleet Update</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">25 New Euro-VI Reefer Units Commissioned</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Expanding our Navi Mumbai–Delhi NCR express cold corridor with dual-evaporator telemetry.
+              </p>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2 days ago</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Instagram • Inside Ops</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Zero-Frost Automated Racking at Vashi Hub</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                A look inside our -22°C deep-freeze chambers supporting seafood and dairy exporters.
+              </p>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">1 week ago</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">YouTube • Industry Talk</span>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Reducing Cold Chain Spoilage at Port Terminals</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+                Our operations team shares best practices for faster customs clearance and reefer plug-in staging.
+              </p>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">2 weeks ago</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 8: CONNECT WITH US
+         ===================================================================== -->
+    <section id="connect" aria-labelledby="heading-connect" data-cms-section="connect" class="py-12 md:py-section bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin">
+        <div class="max-w-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 id="heading-connect" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              Connect With Us
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Ready to streamline your cold warehousing or reefer fleet? Reach our solutions desk directly.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface mt-0.5" aria-hidden="true">mail</span>
+              <div>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Email</p>
+                <a href="mailto:smile@reeferon.com" class="font-title text-title-md text-light-on-surface hover:underline" data-design-text-token="title-md">smile@reeferon.com</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface mt-0.5" aria-hidden="true">call</span>
+              <div>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Phone</p>
+                <a href="tel:+917678047222" class="font-title text-title-md text-light-on-surface hover:underline tabular-nums" data-design-text-token="title-md">+91 76780 47222</a>
+              </div>
+            </div>
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface mt-0.5" aria-hidden="true">location_on</span>
+              <div>
+                <p class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Corporate Office</p>
+                <p class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                  1903, 19th Floor, Ambience Court, Sector 19D, Vashi, Navi Mumbai 400705
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 9: GALLERY
+         ===================================================================== -->
+    <section id="gallery" aria-labelledby="heading-gallery" data-cms-section="gallery" class="py-12 md:py-section bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 id="heading-gallery" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            Gallery
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Inside our cold storage facilities, reefer fleet operations, and port logistics hubs.
+          </p>
+        </div>
+
+        <!-- Full-Width Featured Group Photo -->
+        <figure class="w-full overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+          <img src="images/operations-team.png" alt="ReeferON cold-chain operations and fleet team standing in front of refrigerated warehouse" class="w-full h-80 md:h-96 object-cover block">
+          <figcaption class="px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md font-body text-body-sm text-light-on-surface-variant border-t border-light-outline-variant">
+            <span>ReeferON Operations &amp; Fleet Team</span>
+            <span class="font-label text-label-sm text-light-on-secondary-container bg-light-secondary-container px-gutter-sm py-gutter-xs rounded-full">Team &amp; Hubs</span>
+          </figcaption>
+        </figure>
+
+        <!-- Next Row: Small Multi-Image Gallery Strip -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-sm">
+          <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="images/warehouse-pallet-racking.png" alt="High-bay automated cold storage pallet racking interior" class="w-full h-32 object-cover block">
+            <figcaption class="px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface-variant">Cold Racking (-25°C)</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="images/reefer-semi-truck-at-hub.png" alt="ReeferON refrigerated semi-truck fleet unit" class="w-full h-32 object-cover block">
+            <figcaption class="px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface-variant">Line-Haul Fleet</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="images/port-reefer-containers.png" alt="Refrigerated shipping containers staged at port terminal" class="w-full h-32 object-cover block">
+            <figcaption class="px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface-variant">Port Reefer Staging</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+            <img src="images/cold-storage-loading-dock.png" alt="Modern cold-storage loading dock with refrigerated delivery van" class="w-full h-32 object-cover block">
+            <figcaption class="px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface-variant">Loading Bay Ops</figcaption>
+          </figure>
+          <figure class="overflow-hidden rounded-md border border-light-outline-variant bg-light-surface-container-lowest col-span-2 sm:col-span-1">
+            <img src="images/reefer-truck-on-highway.png" alt="ReeferON highway refrigerated transport truck" class="w-full h-32 object-cover block">
+            <figcaption class="px-gutter-sm py-gutter-xs font-body text-label-sm text-light-on-surface-variant">Express Corridor</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 10: OUR CUSTOMERS (Client Logos + Testimonials)
+         ===================================================================== -->
+    <section id="customers" aria-labelledby="heading-customers" data-cms-section="customers" class="py-12 md:py-section bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="text-center max-w-xl mx-auto flex flex-col gap-gutter-sm">
+          <h2 id="heading-customers" class="font-headline text-headline-md md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            Our Customers
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Trusted by leading food, dairy, seafood, QSR, and pharmaceutical enterprises.
+          </p>
+        </div>
+
+        <!-- Clean Monochrome Client Logo Strip (Echoes Reference) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-md">
+          <div class="py-gutter-md px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center gap-gutter-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors">
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21a7 7 0 0 0 7-7c0-4-4-9-7-11-3 2-7 7-7 11a7 7 0 0 0 7 7Z"></path>
+              <path d="M12 10v11"></path>
+              <path d="M12 15l3-3"></path>
+            </svg>
+            <span class="font-headline text-title-md font-semibold tracking-tight">FreshHarvest</span>
+          </div>
+
+          <div class="py-gutter-md px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center gap-gutter-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors">
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3.5 13c2.2-1.8 4.4-1.8 6.5 0s4.3 1.8 6.5 0 4.3-1.8 4-1"></path>
+              <path d="M5 17c2-1.2 3.8-1.2 5.5 0s3.5 1.2 5.5 0 2.5-.8 3-.5"></path>
+            </svg>
+            <span class="font-headline text-title-md font-semibold tracking-tight">OceanicFoods</span>
+          </div>
+
+          <div class="py-gutter-md px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center gap-gutter-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors">
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 20 6.5 20 17.5 12 22 4 17.5 4 6.5 12 2"></polygon>
+              <path d="M12 7v10"></path>
+              <path d="M7.5 12h9"></path>
+            </svg>
+            <span class="font-headline text-title-md font-semibold tracking-tight">BioCold Pharma</span>
+          </div>
+
+          <div class="py-gutter-md px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center gap-gutter-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors">
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="3"></rect>
+              <path d="M7 15V9l5 4 5-4v6"></path>
+            </svg>
+            <span class="font-headline text-title-md font-semibold tracking-tight">MetroQSR</span>
+          </div>
+
+          <div class="py-gutter-md px-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant flex items-center justify-center gap-gutter-sm text-light-on-surface-variant hover:text-light-on-surface transition-colors col-span-2 sm:col-span-1">
+            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3 12h18"></path>
+              <path d="M12 3a13 13 0 0 1 0 18"></path>
+              <path d="M12 3a13 13 0 0 0 0 18"></path>
+            </svg>
+            <span class="font-headline text-title-md font-semibold tracking-tight">AgroExport</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       SITE FOOTER
+       ===================================================================== -->
+  <footer class="bg-light-primary text-light-on-primary border-t border-light-primary-container pt-gutter-xl pb-gutter-lg">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="inline-flex self-start bg-light-surface px-gutter-sm py-gutter-xs rounded-md">
+            <img src="logo/logo.png" alt="ReeferON" class="h-10 w-auto object-contain block">
+          </div>
+          <p class="font-body text-body-sm text-light-surface-container-highest max-w-prose">
+            Reeferon Supply Chain Solutions Private Limited. End-to-end temperature-controlled warehousing, GPS-tracked reefer transportation, and port cold-chain logistics across India.
+          </p>
+          <div class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-surface-container-highest">
+            <a href="mailto:smile@reeferon.com" class="hover:text-light-on-primary hover:underline">smile@reeferon.com</a>
+            <a href="tel:+917678047222" class="hover:text-light-on-primary hover:underline tabular-nums">+91 76780 47222</a>
+            <span>1903, 19th Floor, Ambience Court, Sector 19D, Vashi, Navi Mumbai 400705</span>
+          </div>
+        </div>
+
+        <nav aria-label="Footer Quick Links" class="md:col-span-3 flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-primary pb-gutter-xs">Company</span>
+          <a href="#achievements" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Achievements</a>
+          <a href="#what-we-do" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">What We Do</a>
+          <a href="#services" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Our Services</a>
+          <a href="#network" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Our Network</a>
+          <a href="#case-studies" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Case Studies</a>
+          <a href="#gallery" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Gallery</a>
+        </nav>
+
+        <nav aria-label="Services &amp; Connect Links" class="md:col-span-2 flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-primary pb-gutter-xs">Solutions</span>
+          <a href="/services/cold-warehousing" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Cold Warehousing</a>
+          <a href="/services/reefer-transportation" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Reefer Fleet</a>
+          <a href="/services/international-logistics" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Port Logistics</a>
+          <a href="#connect" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Connect With Us</a>
+        </nav>
+
+        <nav aria-label="Technical &amp; Legal Links" class="md:col-span-2 flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-primary pb-gutter-xs">Resources</span>
+          <a href="/sitemap.xml" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">XML Sitemap</a>
+          <a href="/robots.txt" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">robots.txt</a>
+          <a href="/privacy-policy" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Privacy Policy</a>
+          <a href="/terms" class="font-body text-body-sm text-light-surface-container-highest hover:text-light-on-primary hover:underline">Terms of Service</a>
+        </nav>
+      </div>
+
+      <div class="pt-gutter-lg border-t border-light-primary-container flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-center sm:text-left">
+        <p class="font-body text-body-sm text-light-surface-container-highest">
+          Copyright © 2023 ReeferOn, All rights reserved.
+        </p>
+        <p class="font-label text-label-sm text-light-surface-container-highest">
+          24/7 Cold-Chain Operations • Pan-India &amp; Port Logistics
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightweight Mobile Nav Toggle Script -->
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (!btn || !drawer) return;
+      function setMenu(open) {
+        btn.setAttribute('aria-expanded', String(open));
+        drawer.hidden = !open;
+      }
+      btn.addEventListener('click', function () {
+        setMenu(btn.getAttribute('aria-expanded') !== 'true');
+      });
+      drawer.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () { setMenu(false); });
+      });
+    })();
+  </script>
+
+
+</body></html>
