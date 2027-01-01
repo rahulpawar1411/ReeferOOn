@@ -33,6 +33,6 @@ Open `index.html` in a browser to view the website.
 ## Contact
 
 - Email: `smile@reeferon.com`
-- Phone: `+91 76780 47222`
-- Office: 1903, 19th Floor, Ambience Court, Sector 19D, Vashi, Navi Mumbai 400705
+- Phone: `+91 97697 17788`
+- Office: Chirag Infotech, Office No. 605, Wagle Industrial Estate, Thane (W), Maharashtra - 400604, India
 - Website: `https://reeferon.com/`
